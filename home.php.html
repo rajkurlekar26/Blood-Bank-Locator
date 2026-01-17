@@ -1,0 +1,82 @@
+
+<?php
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href='https://fonts.googleapis.com/css?family=Adamina' rel='stylesheet'>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <style>
+      body{
+        background-image: linear-gradient(#343A40,#5E2E33);
+        height: 100vh;
+        width: 100vw;
+        
+      }
+      h2{
+        font-family: 'Adamina';
+        color: white;
+        
+      }
+      hr{
+        background-color: white;
+        
+      }
+
+      .card
+        {   
+            -webkit-box-shadow: 10px 10px 47px -9px rgba(0,0,0,0.75);
+            -moz-box-shadow: 10px 10px 47px -9px rgba(0,0,0,0.75);
+            box-shadow: 10px 10px 47px -9px rgba(0,0,0,0.75);
+
+        }
+
+        .card:hover{
+          border-color: white;
+        }
+    </style>
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> -->
+
+    <script src="location.js"></script>
+  </head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#" style="font-family: 'Adamina';">Online Blood Bank</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="homepage.html"> <button type="button" class="btn btn-dark">Blood Bank</button> <span class="sr-only">(current)</span></a>
+            </li>
+
+            <!-- <li class="nav-item active">
+                <a class="nav-link" href="login.html"> <button type="button" class="btn btn-dark">Admin Login</button> <span class="sr-only">(current)</span></a>
+            </li>
+
+            <li class="nav-item active">
+                <a class="nav-link" href="register.html"> <button type="button" class="btn btn-dark">Admin Register</button> <span class="sr-only"></span></a>
+            </li> -->
+
+
+            <li class="nav-item active">
+                <a class="nav-link" href="index.html"> <button type="button" class="btn btn-dark" onclick="alert('Logged out successfully')">Logout</button> <span class="sr-only"></span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-dark" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+<H3 style="color: white; text-align: center; font-family: Adamina;">WELCOME USER!</H3>
+</body>
+</html>
+
+?>

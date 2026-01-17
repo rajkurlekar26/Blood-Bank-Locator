@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href='https://fonts.googleapis.com/css?family=Adamina' rel='stylesheet'>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <style>
+
+      body{
+        background-image: linear-gradient(#343A40,#5E2E33);
+        height: 100vh;
+        width: 100vw;
+      }
+      
+      h2{
+        font-family: 'Adamina';
+      }
+      hr{
+        background-color: white;
+        
+      }
+      #loader {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        z-index: 1;
+        width: 120px;
+        height: 120px;
+        margin: -76px 0 0 -76px;
+        border: 16px solid #f3f3f3;
+        border-radius: 50%;
+        border-top: 16px solid #5E2E33;
+        -webkit-animation: spin 2s linear infinite;
+        animation: spin 2s linear infinite;
+      }
+
+      @-webkit-keyframes spin {
+        0% { -webkit-transform: rotate(0deg); }
+        100% { -webkit-transform: rotate(360deg); }
+      }
+
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+
+      /* Add animation to "page content" */
+      .animate-bottom {
+        position: relative;
+        -webkit-animation-name: animatebottom;
+        -webkit-animation-duration: 1s;
+        animation-name: animatebottom;
+        animation-duration: 1s
+      }
+
+      @-webkit-keyframes animatebottom {
+        from { bottom:-100px; opacity:0 } 
+        to { bottom:0px; opacity:1 }
+      }
+
+      @keyframes animatebottom { 
+        from{ bottom:-100px; opacity:0 } 
+        to{ bottom:0; opacity:1 }
+      }
+
+      .card
+        {   
+            -webkit-box-shadow: 10px 10px 47px -9px rgba(0,0,0,0.75);
+            -moz-box-shadow: 10px 10px 47px -9px rgba(0,0,0,0.75);
+            box-shadow: 10px 10px 47px -9px rgba(0,0,0,0.75);
+
+        }
+
+        .card:hover{
+          border: solid black 2px;
+        }
+    </style>
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> -->
+
+    <script src="location.js"></script>
+  </head>
+<body onload="myFunction()" style="margin: 0;">
+  <div id="loader"></div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#" style="font-family: 'Adamina';">Online Blood Bank</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="homepage.html"> <button type="button" class="btn btn-dark">Blood Bank</button> <span class="sr-only">(current)</span></a>
+            </li>
+
+            <li class="nav-item active">
+                <a class="nav-link" href="login.html"> <button type="button" class="btn btn-dark">Admin Login</button> <span class="sr-only">(current)</span></a>
+            </li>
+
+            <li class="nav-item active">
+                <a class="nav-link" href="register.html"> <button type="button" class="btn btn-dark">Admin Register</button> <span class="sr-only"></span></a>
+            </li>
+
+
+            <li class="nav-item active">
+                <a class="nav-link" href="aboutus.html"> <button type="button" class="btn btn-dark">About Us</button> <span class="sr-only"></span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-dark" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+      <h2 style="text-align: center; color: white; margin-top: 1%;">Striving Towards Eliminating Casualties Due To Lack Of Blood</h2>
+      <hr>
+<div id="myDiv" class="animate-bottom" style="display: none;">     
+      <div class="container" style="margin-top: 2%;">
+        <div class="row">
+          <div class="col-1">
+              
+          </div>  
+          <div class="col-5" id="col-5">
+            <a href="homepage.html" style="text-decoration: none;">
+            <div class="card text-center" style="margin-top:60px; background-color: rgb(52,58,64, 0);">
+              <div class="card-header" style="color: white;" >
+               <strong>USER</strong>
+              </div>
+              <div class="card-body" style="color: white;">
+                <p>Click here to get directed to the Browsing Page</p>
+          <br>
+          <br>
+                <p>Click here to browse through the blood bank</p>
+              </div>
+        
+          </div>
+        </a>
+          </div>
+          <div class="col-5">
+            <a href="register.html" style="text-decoration: none;">
+            <div class="card text-center" style="margin-top:60px; background-color: rgb(52,58,64, 0);">
+              <div class="card-header" style="color: white;" >
+                 <strong> ADMIN </strong>
+              </div>
+              <div class="card-body" style="color: white;">
+                <p>Click here to get directed to the Register page</p>
+                <br>
+                <br>
+                <p>Create an account to manage your blood supply chain</p>
+              </div>
+          </div>
+        </a>    
+          </div>
+          <div class="col-1">
+              
+          </div>
+        </div>
+      </div>
+    
+    <div class="container">
+      <div class="row">
+        <div class="col-1">
+
+        </div>
+        <div class="col-10">
+          <div class="card text-center" style="margin-top:60px; background-color: rgb(52,58,64, 0);  border-color: white;">
+
+            <div class="card-body" style="color: white; ">
+              <p>Every year 12,000 people die in India, alone, because of not getting blood in time</p>
+            </div>
+        </div>
+            
+        </div>
+        </div>
+        <div class="col-1">
+        </div>
+      </div>
+    </div>
+    <nav class="navbar fixed-bottom navbar-light bg-dark" style="height: 60px;; background-color:#5E2E33">
+      <span class="text-muted"><em>Designed & developed by Arjun, Rajvardhan, Shreyash, Sujit</em></span>
+    </nav>
+    <!-- <script>
+      // const successCallback = (position) => {
+      //   console.log(position);
+      // }
+
+      // const errorCallback = (error) => {
+      //   console.error(position);
+      // }
+      // navigator.geolocation.getCurrentPosition(successCallback, errorCallback);
+      // using geolocation method 1
+      
+      
+      navigator.geolocation
+      navigator.geolocation.getCurrentPosition(console.log, console.log)
+      const successfullLookup = (position) => {
+        const{ latitude, longitude} = position.coords;
+        fetch(`https://api.opencagedata.com/geocode/v1/json?q=${latitude}+${longitude}&key=8237a62ab4a9453fa46cfe689b4e9e89`)
+        //fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=en`)
+        
+        .then(response => response.json())
+        .then(data => {
+         const suburb= data.results[0].components.suburb;
+        console.log("You are from " + suburb)
+        
+         
+        })
+          
+        
+      };
+      
+      navigator.geolocation.getCurrentPosition(successfullLookup,console.log);
+
+
+    </scrip> -->
+
+    <script>
+      var myVar;
+      
+      function myFunction() {
+        myVar = setTimeout(showPage, 1000);
+      }
+      
+      function showPage() {
+        document.getElementById("loader").style.display = "none";
+        document.getElementById("myDiv").style.display = "block";
+      }
+      </script>
+
+</body>
+</html>
