@@ -1,6 +1,6 @@
-# Online Blood Bank
+# Blood Bank Locator
 
-Online Blood Bank is a mini web project that helps users discover nearby blood banks and lets admins register/login to add blood bank details.
+Blood Bank Locator is a mini web project that helps users discover nearby blood banks and lets admins register/login to add blood bank details.
 
 ### What this project does
 - **Public view**: Open the dashboard and allow **browser geolocation** to see your detected suburb and a map of blood banks.
